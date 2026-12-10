@@ -290,20 +290,6 @@
         ]
     },
     {
-        "value": "catboom",
-        "text": "Catboom (沈梦溪)",
-        "alias": [
-            "catboom",
-            "cat boom",
-            "maomi",
-            "shen mengxi",
-            "shen"
-        ],
-        "server": [
-            "honorofkings"
-        ]
-    },
-    {
         "value": "chano",
         "text": "Chano (苍)",
         "alias": [
@@ -1173,6 +1159,21 @@
         ]
     },
     {
+        "value": "meowsen",
+        "text": "Meowsen (沈梦溪)",
+        "alias": [
+            "meowsen",
+            "catboom",
+            "cat boom",
+            "maomi",
+            "shen mengxi",
+            "shen"
+        ],
+        "server": [
+            "honorofkings"
+        ]
+    },
+    {
         "value": "mi yue",
         "text": "Mi Yue (芈月)",
         "alias": [
@@ -1837,7 +1838,7 @@
     },
     {
         "value": "annette",
-        "text": "Annette",
+        "text": "Annette ()",
         "alias": [
             "annette"
         ],
@@ -1848,7 +1849,7 @@
     },
     {
         "value": "aoi",
-        "text": "Aoi",
+        "text": "Aoi ()",
         "alias": [
             "aoi"
         ],
@@ -1859,7 +1860,7 @@
     },
     {
         "value": "capheny",
-        "text": "Capheny",
+        "text": "Capheny ()",
         "alias": [
             "capheny"
         ],
@@ -1870,7 +1871,7 @@
     },
     {
         "value": "florentino",
-        "text": "Florentino",
+        "text": "Florentino ()",
         "alias": [
             "florentino"
         ],
@@ -1881,7 +1882,7 @@
     },
     {
         "value": "liliana",
-        "text": "Liliana",
+        "text": "Liliana ()",
         "alias": [
             "liliana"
         ],
@@ -1892,7 +1893,7 @@
     },
     {
         "value": "lorion",
-        "text": "Lorion",
+        "text": "Lorion (洛里昂)",
         "alias": [
             "lorion"
         ],
@@ -1903,7 +1904,7 @@
     },
     {
         "value": "thorne",
-        "text": "Thorne",
+        "text": "Thorne ()",
         "alias": [
             "thorne"
         ],
@@ -1914,7 +1915,7 @@
     },
     {
         "value": "veres",
-        "text": "Veres",
+        "text": "Veres ()",
         "alias": [
             "veres"
         ],
@@ -1925,7 +1926,7 @@
     },
     {
         "value": "zip",
-        "text": "Zip",
+        "text": "Zip (皮皮)",
         "alias": [
             "zip",
             "pipi"
