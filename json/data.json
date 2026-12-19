@@ -1379,17 +1379,15 @@
     },
     {
         "value": "sikong zhen",
-        "text": "Sikong Zhen / Bolt Baron (司空震)",
+        "text": "Sikong Zhen (司空震)",
         "alias": [
             "sikong zhen",
             "sikongzhen",
-            "bolt baron",
             "sikong",
             "skz"
         ],
         "server": [
-            "honorofkings",
-            "arenaofvalor"
+            "honorofkings"
         ]
     },
     {
@@ -1838,7 +1836,7 @@
     },
     {
         "value": "annette",
-        "text": "Annette ()",
+        "text": "Annette (安奈特)",
         "alias": [
             "annette"
         ],
@@ -1849,7 +1847,7 @@
     },
     {
         "value": "aoi",
-        "text": "Aoi ()",
+        "text": "Aoi (星葵)",
         "alias": [
             "aoi"
         ],
@@ -1860,7 +1858,7 @@
     },
     {
         "value": "capheny",
-        "text": "Capheny ()",
+        "text": "Capheny (卡芬妮)",
         "alias": [
             "capheny"
         ],
@@ -1871,7 +1869,7 @@
     },
     {
         "value": "florentino",
-        "text": "Florentino ()",
+        "text": "Florentino (弗洛伦)",
         "alias": [
             "florentino"
         ],
@@ -1882,7 +1880,7 @@
     },
     {
         "value": "liliana",
-        "text": "Liliana ()",
+        "text": "Liliana (莉莉安)",
         "alias": [
             "liliana"
         ],
@@ -1904,7 +1902,7 @@
     },
     {
         "value": "thorne",
-        "text": "Thorne ()",
+        "text": "Thorne (索文)",
         "alias": [
             "thorne"
         ],
@@ -1915,7 +1913,7 @@
     },
     {
         "value": "veres",
-        "text": "Veres ()",
+        "text": "Veres (绯泪)",
         "alias": [
             "veres"
         ],
@@ -2052,6 +2050,16 @@
         "text": "Billow",
         "alias": [
             "billow"
+        ],
+        "server": [
+            "arenaofvalor"
+        ]
+    },
+    {
+        "value": "bolt baron",
+        "text": "Bolt Baron",
+        "alias": [
+            "bolt baron"
         ],
         "server": [
             "arenaofvalor"
