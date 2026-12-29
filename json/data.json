@@ -605,6 +605,18 @@
         ]
     },
     {
+        "value": "fu he",
+        "text": "Fu He (伏鹤)",
+        "alias": [
+            "fu he",
+            "fuhe",
+            "fh"
+        ],
+        "server": [
+            "honorofkings"
+        ]
+    },
+    {
         "value": "fuzi",
         "text": "Fuzi (老夫子)",
         "alias": [
@@ -706,6 +718,20 @@
         ],
         "server": [
             "honorofkings"
+        ]
+    },
+    {
+        "value": "gingie",
+        "text": "Gingie (姜姜)",
+        "alias": [
+            "gingie",
+            "jiang jiang",
+            "jj",
+            "gg"
+        ],
+        "server": [
+            "honorofkings",
+            "arenaofvalor"
         ]
     },
     {

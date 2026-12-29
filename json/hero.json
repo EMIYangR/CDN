@@ -318,6 +318,12 @@
         "img": "159.jpg"
     },
     {
+        "id": 160,
+        "value": "fu he",
+        "text": "伏鹤",
+        "img": ""
+    },
+    {
         "id": 162,
         "value": "nakoruru",
         "text": "娜可露露",
@@ -897,6 +903,12 @@
         "id": null,
         "value": "annette",
         "text": "安奈特",
+        "img": ""
+    },
+    {
+        "id": null,
+        "value": "gingie",
+        "text": "姜姜",
         "img": ""
     }
 ]
