@@ -150,18 +150,13 @@ jobs:
           cat CHANGELOG.md
 
       # ------------------------------------------
-      # 4. 打包 CDN 资源
-      #    - 全量包：CDN-all-{version}.zip
-      #    - 分目录包：js / json / font / downloads 各自打包（存在时才打）
+      # 4. 打包 CDN 资源（仅全量包 CDN-all-{version}.zip）
       # ------------------------------------------
       - name: Package CDN assets
         id: package
         if: steps.vars.outputs.skip != 'true'
         run: |
           VERSION="${{ steps.vars.outputs.version }}"
-          ASSETS=""
-
-          # --- 全量包 ---
           ALL_ZIP="CDN-all-${VERSION}.zip"
           zip -r "$ALL_ZIP" . \
             -x ".git/*" \
@@ -171,24 +166,7 @@ jobs:
             -x "*.zip" \
             -x "*.tar.gz"
           echo "打包完成: $ALL_ZIP ($(du -h "$ALL_ZIP" | cut -f1))"
-          ASSETS="$ASSETS $ALL_ZIP"
-
-          # --- 分目录包 ---
-          for DIR in js json font downloads; do
-            if [ -d "$DIR" ] && [ -n "$(ls -A "$DIR" 2>/dev/null)" ]; then
-              DIR_ZIP="CDN-${DIR}-${VERSION}.zip"
-              zip -r "$DIR_ZIP" "$DIR"
-              echo "打包完成: $DIR_ZIP ($(du -h "$DIR_ZIP" | cut -f1))"
-              ASSETS="$ASSETS $DIR_ZIP"
-            else
-              echo "跳过: $DIR（不存在或为空）"
-            fi
-          done
-
-          # 输出资产文件列表（换行分隔，供 Release 步骤使用）
-          echo "assets<<EOF" >> "$GITHUB_OUTPUT"
-          echo "$ASSETS" | tr ' ' '\n' | grep -v '^$' >> "$GITHUB_OUTPUT"
-          echo "EOF" >> "$GITHUB_OUTPUT"
+          echo "assets=$ALL_ZIP" >> "$GITHUB_OUTPUT"
 
       # ------------------------------------------
       # 5. 创建并推送版本标签（指向本次发布的 commit）

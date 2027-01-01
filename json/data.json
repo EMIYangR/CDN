@@ -2579,6 +2579,16 @@
         ]
     },
     {
+        "value": "oswin",
+        "text": "Oswin",
+        "alias": [
+            "oswin"
+        ],
+        "server": [
+            "arenaofvalor"
+        ]
+    },
+    {
         "value": "paine",
         "text": "Paine",
         "alias": [
